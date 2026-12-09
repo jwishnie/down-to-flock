@@ -7,6 +7,6 @@ minimumReleaseAgeExclude:
   - '@react-router/node@8.5.1 || 8.5.2'
   - '@react-router/serve@8.5.1 || 8.5.2'
   - react-router@8.5.1 || 8.5.2
-  - vite@8.3.6
+  - vite@8.3.6 || 8.4.2
 overrides:
   ajv: ^8.18.0
